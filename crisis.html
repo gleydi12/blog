@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>La Crisis — Mi Blog</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Mi Blog</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">☰</button>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="crisis.html" class="nav-link">La Crisis</a>
+        <a href="curva.html" class="nav-link">La Curva de Aprendizaje</a>
+        <a href="register.html" class="nav-link">Regístrate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="content container article-page">
+      <img class="featured-image" src="https://media.licdn.com/dms/image/v2/D4E12AQEB2n_rQpRuYg/article-cover_image-shrink_720_1280/B4EZoXMglfGoAI-/0/1761325751217?e=2147483647&v=beta&t=FjW_b3nDoE7et-RSPGGeBXIgcbIjs2WRjdMJ1s24oNk" alt="Imagen destacada crisis" loading="lazy">
+      <h2>La Crisis</h2>
+      <p class="meta">Publicado: 31 de enero, 2026 por la ING. GLEYDI PAO</p>
+      <article>
+        <h3>Introducción: El Colapso de la Gestión Manual</h3>
+        <p>Durante décadas, la infraestructura digital del mundo se construyó sobre C y C++. Estos lenguajes otorgaban al programador un poder total sobre el hardware, lo que permitía crear software increíblemente rápido. Sin embargo, este poder dependía de la perfección humana.
+A medida que el software se volvió más complejo (navegadores web, sistemas en la nube, criptografía), los programadores ya no podían rastrear manualmente cada fragmento de memoria. Surgió entonces una crisis donde los errores de programación no solo causaban cierres de programas, sino que ponían en riesgo la seguridad global. La modernización de intérpretes (como Python) y el surgimiento de Rust fueron la respuesta necesaria para rescatar la estabilidad de la computación moderna.</p>
+        <h4>Principales Causas de la Crisis</h4>
+        <p>A. La Fragilidad de la Memoria (El Factor Seguridad)
+En C, el programador debe asignar memoria con malloc y liberarla con free.
+
+El Problema: Un pequeño olvido genera una fuga de memoria (Memory Leak) que agota los recursos del sistema. Un error al liberar memoria genera un puntero colgante (Dangling Pointer), que permite a atacantes acceder a datos privados.
+
+Impacto: Empresas como Microsoft y Google reportaron que el 70% de sus fallos de seguridad críticos año tras año eran causados por estos errores de memoria.
+
+<p>B. El Muro del Multihilo (La Crisis de Concurrencia)
+Para ganar velocidad, los procesadores modernos no se hicieron más rápidos en un solo núcleo, sino que añadieron más núcleos. El software tuvo que aprender a hacer muchas cosas al mismo tiempo (concurrencia).
+
+El Problema: En lenguajes antiguos, si dos partes de un programa intentaban modificar el mismo dato a la vez, el sistema colapsaba o corrompía los datos (Data Races).
+
+Impacto: Los navegadores web (como Firefox) se volvieron inestables y difíciles de mejorar, ya que añadir nuevas funciones causaba errores "fantasma" imposibles de predecir.</p>
+
+C. La Lentitud de los Intérpretes (El Cuello de Botella de Python)
+Lenguajes como Python se volvieron extremadamente populares por su facilidad, pero su intérprete original (CPython) está limitado por el GIL (Global Interpreter Lock).
+
+El Problema: Python no puede aprovechar realmente los procesadores modernos de varios núcleos para tareas pesadas, lo que lo hacía lento para la ciencia de datos y la inteligencia artificial a gran escala.
+
+Impacto: La necesidad urgente de "inyectar" un motor de alto rendimiento (Rust) dentro de Python para modernizar su capacidad de procesamiento.</p>
+
+        <h4>La Solución: Modernización con Rust</h4>
+        <p>Rust surgió para resolver estos tres problemas de un solo golpe:</p>
+
+<p>Seguridad Garantizada: Gracias al Borrow Checker, si el código tiene un riesgo de memoria, no compila.</p>
+
+<p>Velocidad sin Riesgo: Permite el uso de todos los núcleos del CPU sin peligro de corrupción de datos.</p>
+
+Modernización de Python: Herramientas como PyO3 permiten que Python use a Rust como su "corazón" de alto rendimiento, dándole a los desarrolladores lo mejor de ambos mundos.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Mi Blog — Diseño de la Ing. GLEYDI PAO</p>
+    </div>
+  </footer>
+
+  <script src="javascript.js"></script>
+</body>
+</html>
